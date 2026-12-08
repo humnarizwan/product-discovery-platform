@@ -1,0 +1,67 @@
+
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 4500,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "description": "Premium sound quality with comfortable design."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 6500,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
+    "description": "Track your fitness and daily activities."
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "Fashion",
+    "price": 5500,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "description": "Lightweight and stylish everyday shoes."
+  },
+  {
+    "id": 4,
+    "name": "Classic Backpack",
+    "category": "Accessories",
+    "price": 2800,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    "description": "Spacious backpack for work and travel."
+  },
+  {
+    "id": 5,
+    "name": "Sunglasses",
+    "category": "Fashion",
+    "price": 1800,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500",
+    "description": "Modern sunglasses with a premium look."
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 3500,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500",
+    "description": "Portable speaker with powerful audio."
+  },
+  {
+    "id": 7,
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "price": 2200,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500",
+    "description": "Elegant wallet with a compact design."
+  },
+  {
+    "id": 8,
+    "name": "Denim Jacket",
+    "category": "Fashion",
+    "price": 4200,
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500",
+    "description": "A stylish jacket for everyday wear."
+  }
+]

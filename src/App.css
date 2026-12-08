@@ -1,0 +1,56 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+}
+
+.main-container {
+  width: 86%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-container {
+    width: 92%;
+  }
+}
+
+.api-message {
+  text-align: center;
+  padding: 60px 20px;
+  color: #1a0c06;
+}
+
+.api-message h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.api-message p {
+  color: #806e60;
+  margin-bottom: 18px;
+}
+
+.api-message button {
+  background: #1a0c06;
+  color: #f6f3ee;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.api-message button:hover {
+  background: #964f26;
+}
